@@ -1,0 +1,5 @@
+.env
+docker/mysql/mysql-data/
+docker/postgres/postgres-data/
+docker/mongodb/mongodb-data/
+src/wordpress/
